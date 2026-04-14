@@ -8,13 +8,13 @@ Built for the **Claude Builders Hackathon at McGill — April 4, 2026** · Biolo
 
 ## The Problem
 
-When something non-emergency comes up, people without a family doctor have no good option:
+When something non-emergency comes up, people without a family doctor three options:
 
-- **Info-Santé (811)** — phone-only, synchronous, poorly rated, actively shutting down locations
-- **Emergency Room** — 50%+ of ER visits in Quebec are non-urgent; patients flood ERs because there's no structured alternative
-- **Google** — unstructured, anxiety-amplifying, no actionable next step
+- **Call Info-Santé (811)** — phone-only, actively requires someone on the other end, HOURS of wait time, literally actively shutting down locations in Québec
+- **Emergency Room** — According to the government, 50%+ of ER visits in Quebec are non-urgent; unecessarily flooding our ERs is the last thing we need
+- **Consult "Dr. Google"** — anxiety-amplifying Reddit rabbit-holes, misinformation, and no actionable next step
 
-RéponSanté gives them a structured, asynchronous way to get a competent, evidence-grounded answer to: **"Should I worry about this, and what do I do next?"**
+In building RéponSanté, we have created the fourth option: a structured, asynchronous way to get a competent, evidence-grounded answer to the question **"Should I worry about this, and what do I do next?"**
 
 ---
 
